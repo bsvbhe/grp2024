@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bsvbhe.github.io/grp2024/sitemap.xml
